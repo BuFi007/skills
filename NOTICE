@@ -1,0 +1,14 @@
+BUFI integration package
+Copyright 2026 Fantasmita, LLC (doing business as BUFI)
+
+This package contains connection manifests, skills and documentation for
+BUFI's official MCP service. It contains no BUFI application or server code.
+
+"BUFI", the BUFI wordmark and the BUFI ghost logo are trademarks of
+Fantasmita, LLC. The Apache License 2.0 does not grant permission to use
+these trademarks, except as required for reasonable and customary use in
+describing the origin of the package (Apache License 2.0, section 6).
+
+Using this package does not grant access to BUFI. Access requires a BUFI
+account, OAuth consent on BUFI's own screen, and remains subject to BUFI's
+Terms of Service and Privacy Policy.
